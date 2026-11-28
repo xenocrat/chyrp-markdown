@@ -16,7 +16,7 @@ Requirements
 - PHP 8.0+ is required.
 - UTF-8 is the only supported text encoding.
 
-[Multibyte String] and [IntlChar] are recommended for full functionality but not required.
+[Multibyte String] and [Intl] are recommended for full functionality but not required.
 
 Performance
 -----------
@@ -436,7 +436,7 @@ License
 This software is open source and licensed under the MIT License. See [LICENSE] for details.
 
 [Chyrp Lite]: https://chyrplite.net/ "An ultra-lightweight blogging engine, written in PHP."
-[IntlChar]: https://www.php.net/manual/en/class.intlchar.php
+[Intl]: https://www.php.net/manual/en/book.intl.php
 [Multibyte String]: https://www.php.net/manual/en/book.mbstring.php
 [CommonMark]: https://spec.commonmark.org/
 [GFM]: https://github.github.com/gfm/
