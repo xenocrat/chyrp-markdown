@@ -797,15 +797,19 @@ abstract class Parser
 	}
 
 	/**
-	 * Count the length of a UTF-8 encoded string.
+	 * Count the atomic length of a UTF-8 encoded string.
 	 *
 	 * @param string $text - The string to be counted.
 	 * @return int
 	 * @see https://datatracker.ietf.org/doc/html/rfc3629
 	 */
-	protected function utf8Strlen(
+	protected function utf8StrAtomicLength(
 		$text
 	): int {
+		if (function_exists('grapheme_strlen')) {
+			return grapheme_strlen($text) ?: 0;
+		}
+
 		if (function_exists('mb_strlen')) {
 			return mb_strlen($text, 'UTF-8');
 		}
@@ -876,7 +880,7 @@ abstract class Parser
 
 			foreach ($chunks as $chunk) {
 				if ($chunk === "\t") {
-					$length = $this->utf8Strlen($output);
+					$length = $this->utf8StrAtomicLength($output);
 					$output .= str_repeat(
 						$chr,
 						4 - ($length % 4)
