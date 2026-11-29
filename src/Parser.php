@@ -802,6 +802,7 @@ abstract class Parser
 	 * @param string $text - The string to be counted.
 	 * @return int
 	 * @see https://datatracker.ietf.org/doc/html/rfc3629
+	 * @see https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundaries
 	 */
 	protected function utf8StrAtomicLength(
 		$text
