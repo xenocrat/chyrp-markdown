@@ -401,6 +401,10 @@ trait FootnoteTrait
 		$block
 	);
 
+	abstract protected function utf8StrAtomicLength(
+		$text
+	);
+
 	abstract public function getContextId(
 	);
 }
