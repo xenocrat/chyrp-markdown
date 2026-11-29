@@ -181,7 +181,7 @@ abstract class Parser
 		$string
 	): string {
 		$id = str_replace(
-			['&', '<', '>', '"', ' '],
+			['&', '<', '>', '"', '\'', ' ', "\f", "\n", "\r", "\t"],
 			'',
 			strval($string)
 		);
