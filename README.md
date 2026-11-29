@@ -158,7 +158,7 @@ Set the identifier for this rendering context.
 
 * _text_
 
-  A UTF-8 encoded string of text to use as the identifier. Any occurrences of the characters `&`, `<`, `>`, `"`, `'`, ` ` (space), `\f` (form feed), `\n` (line feed), `\r` (carriage return), and `\t` (tab), will be removed from the string.
+  A UTF-8 encoded string of text to use as the identifier. Any occurrences of the characters `&`, `<`, `>`, `"`, `'`, spaces, form feeds, line feeds, carriage returns, and tabs will be removed from the string.
 
 #### Return Values
 
